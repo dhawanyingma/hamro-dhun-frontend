@@ -3,6 +3,7 @@ import './App.css'
 import sampleSongs from './features/songs/data/sampleSongs.js'
 import SongList from './features/songs/components/SongList.jsx'
 import SongDetails from './features/songs/components/SongDetails.jsx'
+import Button from '@mui/material/Button'
 
 function App() {
   const [searchText, setSearchText] = useState('')
@@ -22,9 +23,13 @@ function App() {
 
         <nav aria-label="Main navigation" className="navbar">
           <span className="navbar__brand">HAMRO DHUN </span>
-          <button type="button" onClick={() => setSelectedSong(null)}>
+          <Button
+            variant="contained"
+            type="button"
+            onClick={() => setSelectedSong(null)}
+          >
             Songs
-          </button>
+          </Button>
 
         </nav>
         <p>Find songs and explore their chords</p>
