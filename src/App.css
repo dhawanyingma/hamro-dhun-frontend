@@ -18,17 +18,7 @@
   line-height: 1.8;
   margin-bottom: 24px;
 }
-#song-search {
-  display: block;
-  width: 100%;
-  padding: 10px 12px;
-  margin: 8px 0 16px;
-  border: 1px solid var(--border);
-  border-radius: 6px;
-  background-color: var(--bg);
-  color: var(--text);
-  font: inherit;
-}
+
 input:focus-visible,
 button:focus-visible {
   outline: 2px solid var(--focus-ring);
@@ -65,7 +55,6 @@ button:focus-visible {
   margin: 0;
 }
 
-.song-list-button,
 .navbar button {
   padding:10px 16px;
   border-radius: 6px;
@@ -74,11 +63,6 @@ button:focus-visible {
   transition: background-color 150ms ease, color 150ms ease, border-color 150ms ease;
 }
 
-.song-list-button{
-  border: 1px solid var(--accent);
-  background-color: var(--accent);
-  color: var(--on-accent);
-}
 
 .navbar button {
 border: 1px solid var(--on-accent);
@@ -86,11 +70,7 @@ background-color: transparent;
 color: var(--on-accent);
 }
 
-.song-list-button:hover {
-  border-color: var(--accent-border);
-  background-color: var(--accent-bg);
-  color: var(--text-h);
-}
+
 .navbar button:hover {
   border-color: var(--on-accent);
   background-color: var(--on-accent);
